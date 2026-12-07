@@ -21,10 +21,10 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="459.7402055077582" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="459.7402055077582" y="0" width="0.23177574482473606" height="8" fill="#012456"/>
-                    <rect mask="url(#languages-bar)" x="459.97198125258296" y="0" width="0.020220160048089568" height="8" fill="#C1F12E"/>
-                    <rect mask="url(#languages-bar)" x="459.992201412631" y="0" width="0.007798587368974715" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="459.7406906607541" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="459.7406906607541" y="0" width="0.2283054243204623" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="459.9689960850746" y="0" width="0.023322093862916084" height="8" fill="#C1F12E"/>
+                    <rect mask="url(#languages-bar)" x="459.9923181789375" y="0" width="0.007681821062511594" height="8" fill="#ededed"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -47,7 +47,7 @@
                                 Batchfile
                             </div>
                             <small>
-                                <div>0%</div>
+                                <div>0.01%</div>
                             </small>
                         </div>
                     </section>
