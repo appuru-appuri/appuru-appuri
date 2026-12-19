@@ -21,14 +21,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="424.8095420912293" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="424.8095420912293" y="0" width="17.09361378068966" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="441.90315587191895" y="0" width="15.335012492998255" height="8" fill="#355570"/>
-                    <rect mask="url(#languages-bar)" x="457.23816836491727" y="0" width="2.3069723727465923" height="8" fill="#478CBF"/>
-                    <rect mask="url(#languages-bar)" x="459.5451407376638" y="0" width="0.27955113318102576" height="8" fill="#012456"/>
-                    <rect mask="url(#languages-bar)" x="459.8246918708449" y="0" width="0.1471870299391399" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="459.971878900784" y="0" width="0.021153551640872976" height="8" fill="#C1F12E"/>
-                    <rect mask="url(#languages-bar)" x="459.9930324524249" y="0" width="0.006967547575141556" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="385.9025748539854" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="385.9025748539854" y="0" width="42.23777831012021" height="8" fill="#355570"/>
+                    <rect mask="url(#languages-bar)" x="428.14035316410565" y="0" width="28.277041931877065" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="456.41739509598267" y="0" width="3.153204279042218" height="8" fill="#478CBF"/>
+                    <rect mask="url(#languages-bar)" x="459.5705993750249" y="0" width="0.2539479258560057" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="459.8245473008809" y="0" width="0.14990712276089815" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="459.9744544236418" y="0" width="0.019216164508297585" height="8" fill="#C1F12E"/>
+                    <rect mask="url(#languages-bar)" x="459.9936705881501" y="0" width="0.006329411849904588" height="8" fill="#ededed"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -40,18 +40,18 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>92.35%</div>
+                                <div>83.89%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#355570" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                GDScript
+                                Python
                             </div>
                             <small>
-                                <div>3.33%</div>
+                                <div>6.15%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -81,12 +81,12 @@
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#355570" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Python
+                                GDScript
                             </div>
                             <small>
-                                <div>3.72%</div>
+                                <div>9.18%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -97,7 +97,7 @@
                                 GDShader
                             </div>
                             <small>
-                                <div>0.5%</div>
+                                <div>0.69%</div>
                             </small>
                         </div>
                         <div class="field language details">
